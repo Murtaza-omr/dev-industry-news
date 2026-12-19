@@ -85,3 +85,56 @@ Live sections need internet access to the public APIs above.
 - GitHub: [Murtaza-omr](https://github.com/Murtaza-omr)
 
 Credit: **المبرمج مرتضى / Programmer Mortada**
+
+## Upgrade (2026-12-19): profile, newsroom, press kit, evidence, SEO
+
+Extended only — graphite/emerald design, Hacker News/GitHub/jobs feeds (Remotive
+with Arbeitnow fallback), local CMS and the Sabouna assistant are preserved.
+Bilingual Arabic RTL / English LTR throughout, including `?lang=ar` / `?lang=en`.
+
+- **`#profile` — MURTAZA**: Iraqi, Software Developer, Cybersecurity Technologies
+  Student, Python & C++, interests in cybersecurity/AI/web/mobile/software
+  engineering, presented as an "Iraqi Technology Developer". Bio, Sabouna-ball/
+  monogram author card (no photo), projects (Mortada Platform
+  https://murtaza-omr.github.io/, GitHub, Sabouna AI, Camera Radar), the
+  submitted-certificate gallery (submitted / not independently verified; 10
+  documents submitted network-wide, status pending — never claimed verified),
+  achievements listed only where a live link can check them, and contact:
+  +17633422732 / +447576061496, Instagram @hd34, X @Mutraza_ai, YouTube
+  @MortadaDailyProjects, Telegram @mr_8200. Ownership disclosure is shown.
+- **Feature article** (`#mortada-profile`, permalink
+  `#article/mortada-red-ball-product-line`): disclosure, 2026-12-19 date,
+  Editorial Desk byline, and a references list of live links.
+- **`#newsroom` CMS**: article/author management on top of the existing `#cms`
+  editor; approval states draft → in review → approved → scheduled/published →
+  archived; publishing calendar; archives; per-article references and author;
+  Arabic/English article templates; `#article/<slug>` permalinks with
+  created/updated/published timestamps; media contact form stored in
+  `localStorage` only and labelled browser-only; unified dashboard linking the
+  sister publications and the platform.
+- **Media relations (all browser-only `localStorage`)**: press-release drafts
+  with workflow status, external-coverage tracking (empty until a real link is
+  added), and a journalist directory that starts empty with an add form —
+  names/outlets are never invented.
+- **`#press-kit`**: bio, projects, submitted documents, articles, socials and
+  contact; network coverage vs external coverage (external honestly empty);
+  PDF download at `assets/murtaza-press-kit.pdf` (file added by the network
+  coordinator; the link is in place).
+- **`#evidence`**: Instagram @hd34, TikTok @useryejchx4fhr, Facebook blank
+  (not provided), X @Mutraza_ai, network/project links, external coverage
+  empty, documents and archive links, and a no-guarantee note (listing does not
+  guarantee indexing, external verification or program acceptance).
+- **SEO**: canonical https://murtaza-omr.github.io/dev-industry-news/,
+  Open Graph/Twitter cards, JSON-LD `@graph` with Article + Person +
+  Organization + WebSite, `hreflang` alternates for `?lang=ar` / `?lang=en` /
+  `x-default`, and `sitemap.xml` entries for `#profile`, `#press-kit`,
+  `#newsroom` and `#evidence` (plus the existing sections).
+
+### Search Console placeholder
+
+Google Search Console verification is **not yet configured** — placeholder note
+only. When the owner verifies the property, add the provided
+`<meta name="google-site-verification" content="...">` tag to `<head>` (or the
+HTML verification file at the site root) and submit
+`https://murtaza-omr.github.io/dev-industry-news/sitemap.xml`. No verification
+token is present in this repository, and none should be invented.
