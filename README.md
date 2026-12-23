@@ -84,7 +84,7 @@ Live sections need internet access to the public APIs above.
 - Phone: +17633422732 · +447576061496
 - GitHub: [Murtaza-omr](https://github.com/Murtaza-omr)
 
-Credit: **المبرمج مرتضى / Programmer Mortada**
+Credit: **المطور مرتضى / Developer Mortada**
 
 ## Upgrade (2026-12-19): profile, newsroom, press kit, evidence, SEO
 
